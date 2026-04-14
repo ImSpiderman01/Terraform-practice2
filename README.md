@@ -1,4 +1,4 @@
-# Terraform AWS Starter
+# Terraform AWS Practice
 
 Run:
   terraform init
